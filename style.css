@@ -1,0 +1,125 @@
+:root {
+    --krem: #F5E7C6;
+    --crna: #222222       ;
+    --narandzasta: #FF6D1F;
+    --bela: #FAF3E1;
+}
+body {
+    background-color: var(--krem)
+}
+.wrapper {
+    width: 80%;
+    margin: 0 auto;
+}
+#Bleach{
+    background-color: var(--narandzasta);
+    padding: 20px;
+    text-align: center;
+    border-radius: 20px;
+}
+#navigacija a {
+    color: var(--narandzasta);
+    font-size: 25px;
+    text-decoration: none;
+    padding: 10px;
+}
+.img{
+    margin-left: 0;
+}
+.Ichigo{
+    position: fixed;
+    top: -2000;
+    z-index: -1;
+    width: 600px;
+    left: 0;
+    bottom: 0;
+}
+.Ichigo-desno {
+    position: fixed;
+    top: -2000;
+    z-index: -1;
+    width: 600px;
+    right: 0;
+    bottom: 0;
+}
+/*POZIVNICA*/
+#pozivnica {
+    padding: 20px;
+    width: 60%;
+    margin: 80px auto;
+    box-shadow: 10px 10px 20px black;
+    background-color: var(--narandzasta);
+}
+#pozivnica p {
+    font-size: 30px;
+    font-family: "DynaPuff";
+    text-align: center;
+    letter-spacing: 5px;
+    line-height: 60px;
+    color: var(--crna);
+}
+/*ORGANIZACIJA*/
+#organizacija {
+    margin: 10px auto;
+    width: 50%;
+}
+#organizacija h1 {
+    text-align: center;
+    color: var(--crna);
+}
+.organizacija-elementi img {
+    width: 200px;
+}
+.organizacija-elementi {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+}
+.org {
+    padding: 10px;
+    background-color: var(--narandzasta);
+    box-shadow: 10px 10px 10px black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+    .organizacija-elementi div:hover{
+        transform translateY:(-2px)  ;
+    }
+    
+.org:hover{
+    transform: translateY(-2px);
+}
+
+.org p {
+    margin-top: auto;
+}
+form {
+    background-color: var(--narandzasta);
+    margin-top: 40px;
+    padding: 10px;
+    text-align: center;
+    font-size: 25px;
+}
+form input[type="text"] {
+    display: block;
+    margin: 0 auto;
+    border: none;
+    padding: 5px;
+    background-color: #222222;
+    color: #F5E7C6;
+}
+form button {
+    display: block;
+    margin: 10px auto;
+    padding: 10px 20px ;
+    background-color: var(--crna);
+    color: var(--bela);
+    border: none;
+}
+form button:hover {
+  transform: translateY(-2px);
+  cursor: pointer;
+}
+
